@@ -6,13 +6,13 @@ LLM watermark robustness evaluation using SynthID-Text and Llama 3.2
 
 ## The question
 
-A watermark might be detectable in text straight from an LLM. But screenplay dialogue is routinely revised. **Will the same signal still be visible after a writer or another LLM—rewrites the scene?**
+A watermark might be detectable in text straight from an LLM. But screenplay dialogue is routinely revised. **Will the same signal still be visible after a writer or another LLM rewrites the scene?**
 
 ## What I built
 
 I designed a controlled experiment around **20 original screenplay prompts**, generating ordinary and SynthID-watermarked dialogue with the same Llama model. I tested watermark context lengths **n=5** and **n=10**, then compared the original scores with two revision conditions: **manual edits** and **Llama-based paraphrasing**.
 
-I evaluated detection using **Mean / Weighted Mean scores**, separately calibrated thresholds, classification metrics, ROC-AUC, statistical tests and visualisations.
+I evaluated detection using **Mean / Weighted Mean scores**, separately calibrated thresholds, classification metrics, ROC AUC, statistical tests and visualisations.
 
 ## Follow the experiment
 
