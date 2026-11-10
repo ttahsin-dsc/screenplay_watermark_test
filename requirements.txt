@@ -1,0 +1,12 @@
+# Inferred from the FIVE supplied notebooks; original environment versions were not provided.
+# Verify and pin versions from your working Python 3.11 environment before claiming exact reproducibility.
+torch
+transformers
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+jupyter
+ipykernel
