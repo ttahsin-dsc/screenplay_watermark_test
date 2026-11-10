@@ -18,8 +18,8 @@ I evaluated detection using **Mean / Weighted Mean scores**, separately calibrat
 
 | Chapter | Question | Code |
 | --- | --- | --- |
-| 01 · Generate | Can Llama write the scene with an embedded watermark? | [Generation notebook](llama_3B_synthID_detection.ipynb) |
-| 02 · Calibrate | How do we decide if a score counts as detected? | [Threshold notebook](threshold_detection.ipynb) |
+| 01 · Generate  | Can Llama write the scene with an embedded watermark? | [Generation notebook](llama_3B_synthID_detection.ipynb) |
+| 02 · Calibrate  | How do we decide if a score counts as detected? | [Threshold notebook](threshold_detection.ipynb) |
 | 03 · Rewrite | What happens when the words change? | [Editing PR001–PR008](paraphrasing_detection_PR001_to_PR008.ipynb) · [Editing PR009–PR020](paraphrasing_detection_PR009_to_PR020.ipynb) |
 | 04 · Analyse | How much signal survives, and how confident are we? | [Results notebook](results_analysis.ipynb) |
 
