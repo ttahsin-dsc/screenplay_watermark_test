@@ -25,7 +25,7 @@ I evaluated detection using **Mean / Weighted Mean scores**, separately calibrat
 
 ## What the data showed
 
-**To be finalised after validation:** Add one succinct headline, a detection-rate figure and one ROC or score-distribution figure from the corrected results. The original dissertation reported a much larger loss after Llama paraphrasing than after manual editing; the prompt associations are being checked before publishing definitive percentages.
+**To be finalised after validation:** Add one succinct headline, a detection-rate figure and one ROC or score distribution figure from the corrected results. The original dissertation reported a much larger loss after Llama paraphrasing than after manual editing; the prompt associations are being checked before publishing definitive percentages.
 
 ## What this demonstrates
 
